@@ -9,8 +9,11 @@ The main functions are:
 
 It's anticipated that TTemplate could be used to used manytimes for the same template. However single time use should be ok as well.
 
+===Filling a Template and TValSource===
+Filling a template is a process of substituting actual values into a template.
 
-===TValSource===
+The process is neither case-sensitive nor case-insensitive. Infact it doesn't care about the case of a value, because it simply passes those into TValSource object. So it's up to TValSource object how to interpret those values (in either case-sensitive or case-insensitive manner).
+
 It's critical that LenOf and CopyTo returns exactly the same length for the same value, otherwise the string (and memory) could be corrupted. 
 The reason for LenOf() and CopyTo() to be separated is to prevent unnecessary memory reallocation.
 
