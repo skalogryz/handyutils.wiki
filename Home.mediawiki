@@ -1,0 +1,11 @@
+==Welcome==
+Welcome to the handyutils wiki!
+==StrTemplate==
+
+===TValSource===
+It's critical that LenOf and CopyTo returns exactly the same length for the same value, otherwise the string (and memory) could be corrupted. 
+The reason for LenOf() and CopyTo() to be separated is to prevent unnecessary memory reallocation.
+
+
+===StrTemplateWithClass===
+This is an example of how to implement TValSource based on TStringList.
