@@ -1,6 +1,14 @@
 ==Welcome==
 Welcome to the handyutils wiki!
 ==StrTemplate==
+The main string template implementation at '''StrTemplateCore'''. Note that unit doesn't use ANY RTL units (neither "Classes" nor "SysUtils") there's intent to keep it isolated. (The only system routines used are Copy() and Move())
+
+The main functions are:
+* ParseTemplate - the function/procedure prepares TTemplate object (that keeps an object of a template). 
+* FillTemplate - the function takes earlier prepare TTemplate and produces a string based on the values source TValSource.
+
+It's anticipated that TTemplate could be used to used manytimes for the same template. However single time use should be ok as well.
+
 
 ===TValSource===
 It's critical that LenOf and CopyTo returns exactly the same length for the same value, otherwise the string (and memory) could be corrupted. 
