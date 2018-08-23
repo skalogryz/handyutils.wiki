@@ -25,3 +25,5 @@ The unit provides '''THashedStringList''' class. It's inheritance of TStringList
 Causing 
   st.Values['username']
 to perform faster than on regular TStringList.
+
+Note, for case-insensitive searches AnsiLowerCase is used.
