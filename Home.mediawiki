@@ -20,3 +20,8 @@ The reason for LenOf() and CopyTo() to be separated is to prevent unnecessary me
 
 ===StrTemplateWithClass===
 This is an example of how to implement TValSource based on TStringList.
+==HashStrings==
+The unit provides '''THashedStringList''' class. It's inheritance of TStringList, with all names and actual string values stored as hashed. Provides a faster search of IndexOf and IndexOfName.
+Causing 
+  st.Values['username']
+to perform faster than on regular TStringList.
